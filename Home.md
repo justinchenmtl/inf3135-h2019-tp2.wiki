@@ -5,4 +5,9 @@
 Ce projet consiste à trouver le nombre parfait en programmant en C, en manipulant des données, des fichiers et en gérant des paramètres et des options à partir de la ligne de commande.
 
 
+1. [Nombre parfait](https://github.com/justinchenmtl/inf3135-h2019-tp2/wiki/1.-Nombre-parfait)
+2. [Nombre parfait et nombre premier](https://github.com/justinchenmtl/inf3135-h2019-tp2/wiki/2.-Nombre-parfait-et-nombre-premier)
+3. [Bash](https://github.com/justinchenmtl/inf3135-h2019-tp2/wiki/3.-Bash)
+
 ***
+
