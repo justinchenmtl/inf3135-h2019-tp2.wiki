@@ -2,7 +2,7 @@
 ### Ici vous pouvez trouver tous les matériaux supplémentaires liés au projet.
 ***
 
-Ce projet consiste à trouver le nombre parfait en programmant en C, en manipulant des données, des fichiers et en gérant des paramètres et des options à partir de la ligne de commande.
+Ce projet consiste à trouver le nombre parfait en programmant en C, en manipulant des données, des fichiers et en gérant des paramètres et des options à partir de la ligne de commande. Le contenu est comme suit：
 
 
 1. [Nombre parfait](https://github.com/justinchenmtl/inf3135-h2019-tp2/wiki/1.-Nombre-parfait)
